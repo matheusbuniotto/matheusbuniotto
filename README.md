@@ -1,8 +1,8 @@
 # Matheus Buniotto
 
-Data and AI engineer in Brazil. Mostly working with Python, TypeScript, and Go on data tooling, agents, and evals.
+Data and AI engineer in Brazil, builder at heart. Mostly working with Python, TypeScript, and Go on data tooling, agents, and evals.
 
-Notes on evals at [evals.com.br](https://evals.com.br) and [aprendaevals.com.br](https://aprendaevals.com.br).
+Spent a few years as a Data Scientist focused on experimentation and causal / A/B testing — still a big part of how I like to think and build.
 
 ## Projects
 
