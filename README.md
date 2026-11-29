@@ -1,18 +1,14 @@
 # Matheus Buniotto
 
-AI engineer in Brazil. I build LLM agents you can measure — eval gates, durable execution, and production-grade Python.
+Data and AI engineer in Brazil. Mostly working with Python, TypeScript, and Go on data tooling, agents, and evals.
 
-I write about evals at [evals.com.br](https://evals.com.br) and [aprendaevals.com.br](https://aprendaevals.com.br).
+Notes on evals at [evals.com.br](https://evals.com.br) and [aprendaevals.com.br](https://aprendaevals.com.br).
 
-## Featured work
+## Projects
 
-- **[pydantic-ai-durable](https://github.com/matheusbuniotto/pydantic-ai-durable)** — Crash-resilient PydanticAI harness: resumable runs, approvals, and sagas. On [PyPI](https://pypi.org/project/pydantic-ai-durable/).
-- **[dbt-factory](https://github.com/matheusbuniotto/dbt-factory)** — Analytics engineering factory: dbt agents in git worktrees, definition-of-done gates, and an eval suite.
-- **[peer-ai](https://github.com/matheusbuniotto/peer-ai)** — An agent that reviews and designs A/B tests with a real statistics toolbox, scored against simulated ground truth.
-- **[genie-to-claude](https://github.com/matheusbuniotto/genie-to-claude)** — Migrate a Databricks Genie space to Claude and prove the answers survived, with number-parity evals.
-- **[bricksbot](https://github.com/matheusbuniotto/bricksbot)** — Multi-bot lakehouse assistant you install in your own Databricks workspace as a Databricks App.
-- **[go-google-mcp](https://github.com/matheusbuniotto/go-google-mcp)** — MCP server in Go for Google Workspace (Drive, Gmail, Calendar, Sheets, Docs, and Tasks).
-
-Open to AI Engineer and Lead AI Engineer roles.
-
-Background: product and experimentation, then data science, then software and AI engineering. I care less about clever prompts than about whether a system is deterministic, measurable, and useful.
+- **[bricksbot](https://github.com/matheusbuniotto/bricksbot)** — Databricks App for running lakehouse assistants inside your own workspace.
+- **[pydantic-ai-durable](https://github.com/matheusbuniotto/pydantic-ai-durable)** — Durable execution harness for PydanticAI (resumable runs, approvals, sagas).
+- **[dbt-factory](https://github.com/matheusbuniotto/dbt-factory)** — dbt agents in isolated git worktrees with check gates and analyst review.
+- **[peer-ai](https://github.com/matheusbuniotto/peer-ai)** — A/B test review and design agent backed by a deterministic stats toolbox.
+- **[genie-to-claude](https://github.com/matheusbuniotto/genie-to-claude)** — Tooling and parity checks for moving a Databricks Genie space to Claude.
+- **[go-google-mcp](https://github.com/matheusbuniotto/go-google-mcp)** — Go MCP server for Google Workspace (Drive, Gmail, Calendar, Sheets, Docs, Tasks).
